@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, sans-serif;
+}
+
+.navigasi {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: calc(100% - 80px);
+    margin: 20px 40px;
+    padding: 0 40px;
+    border-radius: 50px;
+    background-color: #3b4997;
+    height: 70px;
+    color: white;
+    position: fixed;
+    z-index: 1000;
+}
+
+.logo {
+    margin-right: auto;
+}
+
+.menu ul li {
+    list-style: none;
+    display: inline-block;
+    margin-right: 35px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.menu ul li a:hover {
+    color: lightskyblue;
+    font-style: italic;
+}
+
+.nav-btn {
+    padding-left: 10px;
+}
+
+.btn-selengkapnya {
+    background-color: #5edfff;
+    color: #1e2a6e;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-selengkapnya:hover {
+    background-color: #29b6f6;
+    color: white;
+}
+
+/* Bagian Banner & Foto Profil */
+.banner {
+    background-color: #3b5999;
+    height: 600px;
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+    border-bottom-left-radius: 50% 50px ;
+    border-bottom-right-radius: 50% 50px;
+}
+
+.banner img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 6px solid white;
+    margin-bottom: 20px;
+}
+
+.banner h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+.banner p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.banner button {
+    background-color:white;
+    color: #1e2a6e;
+    font-weight: bold;
+    padding: 15px;
+    width: 350px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.banner button:hover {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+h1 span::before {
+    content: '';
+    animation: gerak infinite 8s ease;
+    transform: translateY(-50%);
+    color: lightblue;
+}
+
+@keyframes gerak {
+    0% { content: 'Selamat Datang'; }
+    50% { content: 'Saya Keyla Syabila Sidabutar'; }
+    100% { content: 'Terima Kasih Sudah Singgah!'; }
+}
+
+/* Bagian Cerita Singkat Tentangku */
+.box-tentang {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 130px 20px 130px 20px;
+    color: #4d4d4d;
+    background-color: #ffffff;
+}
+
+.tentang-konten {
+    display: flex;
+    max-width: 950px;
+    align-items: center;
+    gap: 50px;
+}
+
+.tentang-kiri img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #161e74;
+}
+
+.tentang-kanan {
+    text-align: left;
+}
+
+.tentang-kanan h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #3b4997;
+}
+
+.tentang-kanan p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+    padding: 0;
+}
+
+/* Riwayat Pendidikan */
+.box-pendidikan {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #4d4d4d;
+    padding-top: 100px;
+}
+
+.box-pendidikan h1 {
+    font-size: 28px;
+    color: #3b4997;
+}
+
+.list-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.box-kiri, .box-tengah, .box-kanan {
+    width: 300px;
+    height: 350px;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.box-kiri:hover, .box-tengah:hover, .box-kanan:hover {
+    background-color: #3b5999;
+    color: white;
+} 
+
+.box-pendidikan h3, .box-softskill h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.box-pendidikan p, .box-softskill p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Softskill */
+.box-softskill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #4d4d4d;
+    padding-top: 100px;
+    margin-bottom: 50px;
+}
+
+.box-softskill h1 {
+    font-size: 28px;
+    color: #3b4997;
+}
+
+.list-card2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Kontak */
+.box-kontak {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3b5999; /* Mengikuti tema biru di gambar */
+    max-width: 950px;
+    margin: 80px auto;
+    padding: 45px 60px;
+    border-radius: 30px;
+    color: white;
+}
+
+.kontak-kiri {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.box-kontak img {
+    width: 100px;
+}
+
+.kontak-teks h1 {
+    font-size: 30px;
+}
+
+.kontak-teks h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.btn-contact {
+    background-color: #5edfff;
+    color: #1e2a6e;
+    padding: 20px 50px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Footer */
+.footer {
+    background-color: #163f93;
+    width: 100%;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 50px;
+}
